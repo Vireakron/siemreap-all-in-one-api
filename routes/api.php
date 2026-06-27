@@ -1,5 +1,10 @@
 <?php
 
+use App\Http\Controllers\Api\V1\Admin\CategoryController as AdminCategoryController;
+use App\Http\Controllers\Api\V1\Admin\EventController as AdminEventController;
+use App\Http\Controllers\Api\V1\Admin\ItineraryController as AdminItineraryController;
+use App\Http\Controllers\Api\V1\Admin\PlaceController as AdminPlaceController;
+use App\Http\Controllers\Api\V1\Admin\ReviewController as AdminReviewController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\CategoryController;
 use App\Http\Controllers\Api\V1\EventController;
@@ -7,11 +12,6 @@ use App\Http\Controllers\Api\V1\ItineraryController;
 use App\Http\Controllers\Api\V1\PlaceController;
 use App\Http\Controllers\Api\V1\ReviewController;
 use App\Http\Controllers\Api\V1\StatusController;
-use App\Http\Controllers\Api\V1\Admin\CategoryController as AdminCategoryController;
-use App\Http\Controllers\Api\V1\Admin\EventController as AdminEventController;
-use App\Http\Controllers\Api\V1\Admin\ItineraryController as AdminItineraryController;
-use App\Http\Controllers\Api\V1\Admin\PlaceController as AdminPlaceController;
-use App\Http\Controllers\Api\V1\Admin\ReviewController as AdminReviewController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix(config('api.version'))->group(function (): void {
